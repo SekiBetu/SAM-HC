@@ -16,6 +16,6 @@ export default defineConfig({
       '@theme': resolve(__dirname, 'src/theme'),
     },
   },
-  server: { port: 5174 },
+  server: { port: 5120, strictPort: true },
   build: { chunkSizeWarningLimit: 1000 },
 });

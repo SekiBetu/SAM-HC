@@ -36,7 +36,7 @@ builder.Services.AddCors(options =>
     {
         // Backend only binds to 127.0.0.1 (loopback), so allowing any origin is safe.
         // This is required for the packaged Electron build where the renderer loads from
-        // a local file (null origin) rather than http://localhost:5173.
+        // a local file (null origin) rather than http://localhost:5120.
         policy
             .SetIsOriginAllowed(_ => true)
             .AllowAnyHeader()

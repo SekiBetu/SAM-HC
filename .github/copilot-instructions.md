@@ -22,7 +22,7 @@ Always use `npm run <script>` — never invoke eslint, prettier, or tsc via npx 
 ```bash
 # Development
 npm run dev                  # Build .NET + launch Vite dev server + Electron together
-npm run dev:frontend         # Vite dev server only (port 5174)
+npm run dev:frontend         # Vite dev server only (port 5120)
 npm run dev:desktop          # Compile + launch Electron only
 
 # Build

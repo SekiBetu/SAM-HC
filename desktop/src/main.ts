@@ -56,7 +56,7 @@ const createMainWindow = (): void => {
   });
 
   if (isDev) {
-    mainWindow.loadURL('http://localhost:5174');
+    mainWindow.loadURL('http://localhost:5120');
   } else {
     mainWindow.loadFile(
       path.join(import.meta.dirname, '..', 'renderer', 'index.html'),
@@ -169,7 +169,7 @@ ipcMain.handle(
     });
 
     if (isDev) {
-      gameWindow.loadURL(`http://localhost:5174?${params.toString()}`);
+      gameWindow.loadURL(`http://localhost:5120?${params.toString()}`);
     } else {
       gameWindow.loadFile(
         path.join(import.meta.dirname, '..', 'renderer', 'index.html'),
@@ -226,7 +226,7 @@ ipcMain.handle(
     const params = new URLSearchParams({ mode: 'bulk-unlock' });
 
     if (isDev) {
-      bulkWindow.loadURL(`http://localhost:5174?${params.toString()}`);
+      bulkWindow.loadURL(`http://localhost:5120?${params.toString()}`);
     } else {
       bulkWindow.loadFile(
         path.join(import.meta.dirname, '..', 'renderer', 'index.html'),
